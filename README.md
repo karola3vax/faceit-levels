@@ -74,3 +74,5 @@ FACEIT is a trademark of its respective owner. This project is not affiliated wi
 ## License
 
 Copyright (C) 2026 karola3vax. Licensed under the GNU Affero General Public License v3.0 only. See [LICENSE](LICENSE).
+
+Made by karola3vax. For paid CS2 server protection, see CS2AC (anti-cheat) and CS2FOW (anti-wallhack) at [karola3vax.com](https://karola3vax.com).
