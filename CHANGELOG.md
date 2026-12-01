@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.3 (2026-12-01)
+
+- A CS2 update that moves the game's frame function no longer crashes the server. Faceit Levels checks the function before it hooks it; if it moved, the plugin does not load and the console says why.
+- Built on the current s2sdk; the local SDK patch for CS2 build 2000950 is gone.
+- Nothing else changes in game.
+
 ## 2.0.2
 
 - Fixes server crashes on the CS2 update of November 23, 2026 (build 2000950). 2.0.1 does not work on this build.
