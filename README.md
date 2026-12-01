@@ -10,7 +10,7 @@ A Metamod:Source plugin for Counter-Strike 2 that shows every player's FACEIT le
 - Players without a FACEIT CS2 account keep their own coin
 - Each level is looked up once and refreshed every hour (configurable), with a small cache that survives restarts
 - Windows and Linux
-- No offsets to update after CS2 updates: player fields are read from CS2's own schema at load
+- Player fields are read from CS2's own schema at load, so they need no update after CS2 updates; a CS2 update that changes the server's functions can still need a new release
 
 ## Requirements
 
