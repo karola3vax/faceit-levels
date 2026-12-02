@@ -57,6 +57,7 @@ def main() -> None:
   shutil.copy2(binary, stage / "faceit_levels" / "bin" / name)
   shutil.copy2(ROOT / "configs" / "config.ini", stage / "faceit_levels" / "config.ini")
   shutil.copy2(ROOT / "configs" / "faceit_levels.vdf", stage / "metamod" / "faceit_levels.vdf")
+  shutil.copy2(ROOT / "LICENSE", stage / "faceit_levels" / "LICENSE")
   print(f"Built {binary}")
 
 
